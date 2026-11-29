@@ -1,0 +1,20 @@
+-- Disaster Response Metrics — Metric View Definition
+-- This will be created in the SQL Editor using Genie Code.
+--
+-- Target: gov_ai.fema_gold.disaster_response_metrics
+-- Source: gov_ai.fema_gold.disaster_declarations
+--         JOIN gov_ai.fema_gold.public_assistance_projects
+--
+-- Measures:
+--   - Total Declarations: COUNT(DISTINCT disasterNumber)
+--   - Total Obligated Amount: SUM(federalShareObligated)
+--   - Average Project Cost: AVG(federalShareObligated)
+--   - Declaration Count by Incident Type
+--
+-- Fields:
+--   - Fiscal Year
+--   - State
+--   - Incident Type
+--   - Incident Category
+--
+-- TODO: Genie Code will generate the full CREATE VIEW ... WITH METRICS LANGUAGE YAML statement
