@@ -80,15 +80,16 @@ print(f"✅ gov_ai.fema_bronze.raw_public_assistance — {row_count:,} rows save
 # MAGIC %md
 # MAGIC ## Step 4: Ingest Hazard Mitigation Assistance Projects
 # MAGIC 
-# MAGIC Source: `https://www.fema.gov/api/open/v2/HazardMitigationAssistanceProjects`
+# MAGIC Source: `https://www.fema.gov/api/open/v4/HazardMitigationAssistanceProjects`
 # MAGIC 
 # MAGIC This dataset contains BRIC, FMA, and related mitigation awards.
+# MAGIC Note: This dataset uses API **v4** (v2 was retired).
 
 # COMMAND ----------
 
-print("⏳ Pulling Hazard Mitigation Projects from OpenFEMA API...")
+print("⏳ Pulling Hazard Mitigation Projects from OpenFEMA API (v4)...")
 
-url = "https://www.fema.gov/api/open/v2/HazardMitigationAssistanceProjects?$format=csv"
+url = "https://www.fema.gov/api/open/v4/HazardMitigationAssistanceProjects?$format=csv"
 pdf = pd.read_csv(url, low_memory=False)
 
 print(f"📥 Downloaded {len(pdf):,} rows, {len(pdf.columns)} columns")
